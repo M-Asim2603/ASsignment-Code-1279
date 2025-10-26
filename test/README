@@ -1,0 +1,14 @@
+
+IN this Assignment  we do the question 3 
+Task 1 code --> in which we have two leds and two push button or oled display we use 
+      one button to change mode from 0 to 3 and other change mode to rest . 
+      mode 1 in which one light is off or other is on after some delay other light is on or on light will off. 
+      mode 2 both light bright . 
+      mode 3 light from fade to bright .
+      task1.cpp have the code of TAsk 1 and 1diagram.json have the code of the diagram 
+
+Task 2 code --> in which we have one led ,buzzer, one btn , one oled display 
+       when we short pressed button it dispalay the light . or long pressed tone the buzzer. 
+       oled dispay the bton . or tell led is on or buzzer or long pressed or short pressed . 
+       main.cpp have task 2 code or diagram 1 have task 2 diagram 
+       
